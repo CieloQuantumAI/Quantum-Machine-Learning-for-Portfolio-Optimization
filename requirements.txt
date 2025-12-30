@@ -1,0 +1,23 @@
+# Quantum Computing - Use compatible versions
+qiskit==1.0.2
+qiskit-machine-learning==0.7.2
+qiskit-aer==0.13.3
+qiskit-algorithms==0.3.0
+
+# Classical ML
+scikit-learn==1.4.0
+numpy==1.26.4
+pandas==2.1.4
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.1
+
+# UI
+streamlit==1.37.0
+
+# Data
+yfinance==0.2.36
+
+# Utilities
+python-dotenv==1.0.1
